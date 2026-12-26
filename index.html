@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#160b1b" />
+  <meta name="description" content="A little birthday world made especially for Bhutki." />
+  <title>Bhutki — A Little Birthday World</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar" aria-label="Birthday experience controls">
+      <button class="top-btn back-btn" id="backBtn" type="button" aria-label="Go back">← <span>Back</span></button>
+      <div class="preview-pill">✦ A LITTLE SURPRISE ✦</div>
+      <button class="top-btn sound-btn" id="soundBtn" type="button" aria-label="Toggle sound">♫</button>
+    </header>
+
+    <div id="sceneRoot" class="scene-root" aria-live="polite"></div>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
